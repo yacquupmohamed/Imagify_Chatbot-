@@ -83,8 +83,8 @@ function App() {
                     minHeight: "64px",
                 }}
             >
-                <h5 className="mb-0 fw-bold text-primary">
-                    Bile Initiative Bot
+                <h5 className="mb-0 fw-bold text-primary no-underline">
+                    <a href="http://localhost:5174/" className="text-decoration-none">Imagify Bot</a>
                 </h5>
 
                 <div className="d-flex gap-2">
@@ -129,8 +129,8 @@ function App() {
                             </h1>
 
                             <p className="text-secondary mb-5">
-                                Ask Bile Initiative Bot about programming, ICT,
-                                software development, or Bile Initiative.
+                                Ask Imagify AI Assistant about AI image generation,
+                                 text-to-image, prompts, account management, or Imagify.
                             </p>
 
                             {/* SUGGESTIONS */}
@@ -141,16 +141,16 @@ function App() {
                                         className="btn w-100 text-start p-3 border rounded-4 bg-light"
                                         onClick={() =>
                                             useSuggestion(
-                                                "Explain React useState in simple terms"
+                                                "How can I generate an image from text"
                                             )
                                         }
                                     >
                                         <div className="fw-semibold mb-1">
-                                            💻 Learn React
+                                            🖼️ Text-to-Image Generation
                                         </div>
 
                                         <small className="text-secondary">
-                                            Explain React useState simply
+                                           How can I generate an image from text?
                                         </small>
                                     </button>
                                 </div>
@@ -161,16 +161,16 @@ function App() {
                                         className="btn w-100 text-start p-3 border rounded-4 bg-light"
                                         onClick={() =>
                                             useSuggestion(
-                                                "What is the Bile Initiative?"
+                                                "How can I create high-quality AI images"
                                             )
                                         }
                                     >
                                         <div className="fw-semibold mb-1">
-                                            🎓 Bile Initiative
+                                            ✨ AI Image Creation
                                         </div>
 
                                         <small className="text-secondary">
-                                            Learn about the programme
+                                            How can I create high-quality AI images?
                                         </small>
                                     </button>
                                 </div>
@@ -181,16 +181,16 @@ function App() {
                                         className="btn w-100 text-start p-3 border rounded-4 bg-light"
                                         onClick={() =>
                                             useSuggestion(
-                                                "Teach me Node.js step by step"
+                                                " How can I download my generated image"
                                             )
                                         }
                                     >
                                         <div className="fw-semibold mb-1">
-                                            🚀 Learn Node.js
+                                            📥 Image Download
                                         </div>
 
                                         <small className="text-secondary">
-                                            Start backend development
+                                           How can I download my generated image?
                                         </small>
                                     </button>
                                 </div>
@@ -201,16 +201,16 @@ function App() {
                                         className="btn w-100 text-start p-3 border rounded-4 bg-light"
                                         onClick={() =>
                                             useSuggestion(
-                                                "Give me a MERN stack project idea"
+                                                " How can I manage my Imagify account"
                                             )
                                         }
                                     >
                                         <div className="fw-semibold mb-1">
-                                            💡 Project Ideas
+                                            👤 User Account Management
                                         </div>
 
                                         <small className="text-secondary">
-                                            Get a MERN stack project idea
+                                            How can I manage my Imagify account?
                                         </small>
                                     </button>
                                 </div>
@@ -237,7 +237,7 @@ function App() {
                                 {/* BOT NAME */}
                                 {msg.role === "bot" && (
                                     <div className="fw-semibold text-primary mb-2">
-                                        Bile Initiative Bot
+                                        imagify Bot
                                     </div>
                                 )}
 
@@ -323,7 +323,7 @@ function App() {
                     {loading && (
                         <div className="mb-4">
                             <div className="fw-semibold text-primary mb-1">
-                                Bile Initiative Bot
+                                Imagify Bot
                             </div>
 
                             <div className="d-flex align-items-center text-secondary">
@@ -371,7 +371,7 @@ function App() {
                         <input
                             type="text"
                             className="form-control border-0 shadow-none"
-                            placeholder="Ask Bile Initiative Bot"
+                            placeholder="Ask Imagify Bot"
                             value={message}
                             onChange={(e) => setMessage(e.target.value)}
                             disabled={loading}
@@ -404,7 +404,7 @@ function App() {
                                 fontSize: "11px",
                             }}
                         >
-                            Bile Initiative Bot can make mistakes. Please verify important information.
+                            Imagify AI Assistant can make mistakes. Please verify important information before making important decisions.
                         </small>
                     </div>
                 </form>
